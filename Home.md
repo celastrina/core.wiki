@@ -10,9 +10,9 @@ HTTP: 4.6.11
 Timer: 4.2.7
 
 Please find us on npmjs.com at:
-[https://www.npmjs.com/package/@celastrina/core]
-[https://www.npmjs.com/package/@celastrina/http]
-[https://www.npmjs.com/package/@celastrina/timer]
+- [@celastrina/core](https://www.npmjs.com/package/@celastrina/core)
+- [@celastrina/http](https://www.npmjs.com/package/@celastrina/http)
+- [@celastrina/timer](https://www.npmjs.com/package/@celastrina/timer)
 
 ## Notice about prior versions and Add-Ons
 Celastrinajs went through a major architecture change in version 4. The @celastrina/message, @celastrina/semaphore, @celastrina/transact, and @celastrina/recaptcha are in the process of being updated to the new core version 4. Please be patient while we continue this effort.
