@@ -5,9 +5,9 @@ Celastrina is a JavaScript framework for simplifying server-less compute in Micr
 Celastrina is flexible enough to support small open-source efforts and can easily scale up to large enterprise deployments. Celastrina is committed to maintaining compatibility with JavaScript libraries released by Microsoft and will continue to adapt and grow with the Microsoft Azure eco-system.
 
 ## Latest Stable Version
-Core: 4.11.34
-HTTP: 4.6.11
-Timer: 4.2.7
+- Core: 4.11.34
+- HTTP: 4.6.11
+- Timer: 4.2.7
 
 Please find us on npmjs.com at:
 - [@celastrina/core](https://www.npmjs.com/package/@celastrina/core)
