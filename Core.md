@@ -16,7 +16,7 @@ For the most part, the resource ID is optional and Celastrina defaults the manag
 
 The figure below depicts the intended security architecture for a Celastrina application.
 
-**...image...**
+![Architecture Security](https://github.com/celastrina/core/blob/main/wiki/images/architecture_security.png)
 
 The resource name is the Azure Resource name, typically following a URL naming convention
 
