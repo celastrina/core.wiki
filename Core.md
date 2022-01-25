@@ -298,3 +298,4 @@ let _value = await context.properties.convertObject("property-name", createMyCus
 The string value from the property will be passed in to your factory method where you can convert it to what ever object you want.
 
 ## Application Settings Properties
+By default, Celastrina uses the AppSettingsPropertyManager. This is a direct wrapper around
