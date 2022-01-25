@@ -1,7 +1,7 @@
 # Framework Architecture
 Celastrina consists of 8 key concepts at its core: a Resource Manager, Permission Manager, Property Manager, Sentry, Configuration, Context, a Base function, and Add-Ons. The base function enforces a basic lifecycle for all Celastrina function types while the Configuration maintains the core concepts in memory throughout the lifecycle of the function. These in-memory concepts help increase run-time performance. Resources and Properties are lazy-loaded and cached outside the context of a request to maintain speed of access to crucial run-time configuration.
 
-![Architecture Stack](https://github.com/celastrina/core/wiki/images/architecture_stack.png)
+![Architecture Stack](https://github.com/celastrina/core/blob/main/wiki/images/architecture_stack.png)
 
 Celastrina was written using pure JavaScript, ECMAScript 6+, with type safety enforced at edit/unit-test time using JSDoc. It was a deliberate decision to NOT use Typescript as Celastrina routinely takes advantage of JavaScript’s variant abilities. There is no intention on migrating to TypeScript and IMHO, if you want type-safety you should probably be using C# or Java!
 
