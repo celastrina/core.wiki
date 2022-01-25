@@ -4,7 +4,7 @@ Celastrina consists of 8 key concepts at its core: a Resource Manager, Permissio
 ### Technology Stack
 The internal technology stack for Celastrina.
 
-![Architecture Stack](https://github.com/celastrina/core/blob/main/wiki/images/architecture_stack.png)
+![Technology Stack](https://github.com/celastrina/core/blob/main/wiki/images/architecture_stack.png)
 
 ### Architecture Framework
 A typical microservices application in Celastrina on Azure.
