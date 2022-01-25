@@ -255,15 +255,16 @@ The property manager provides a means to access and cache properties for your ap
 
 The PropertyManager provides accessors for the following types:
 
-Function	Type	Description
-getProperty	string	Returns the raw property value from the source.
-getBoolean	boolean	Converts a string property into a Boolean where “true” is true, anything else if false.
-getDate	Date	Converts a string property into a Date.
-getNumber	number	Converts a string property into a Number.
-getObject	Object	Converts a string property into an Object via JSON.parse.
-getRegExp	RegExp	Converts a string property into a regular expression.
-getTypedProperty	*	Converts a string property to a specified type using a type name.
-convertObject	Object	Converts a string property to an object using a supplied factory function.
+|Function	|Type	|Description
+++++++++++++++++|+++++++|+++++++++++
+|getProperty	|string	|Returns the raw property value from the source.
+|getBoolean	|boolean	|Converts a string property into a Boolean where “true” is true, anything else if false.
+|getDate	|Date	|Converts a string property into a Date.
+|getNumber	|number	|Converts a string property into a Number.
+|getObject	|Object	|Converts a string property into an Object via JSON.parse.
+|getRegExp	|RegExp	|Converts a string property into a regular expression.
+|getTypedProperty	|*	|Converts a string property to a specified type using a type name.
+|convertObject	|Object	|Converts a string property to an object using a supplied factory function.
 
 All the getter methods are Promised based and take an optional defaultValue that gets returned if the property specified is undefined or null.
 
