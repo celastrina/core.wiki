@@ -3,10 +3,12 @@ Celastrina consists of 8 key concepts at its core: a Resource Manager, Permissio
 
 ### Technology Stack
 The internal technology stack for Celastrina.
+
 ![Architecture Stack](https://github.com/celastrina/core/blob/main/wiki/images/architecture_stack.png)
 
 ### Architecture Framework
 A typical microservices application in Celastrina on Azure.
+
 ![Architecture Framework](https://github.com/celastrina/core/blob/main/wiki/images/architecture_framework_api.png)
 
 Celastrina was written using pure JavaScript, ECMAScript 6+, with type safety enforced at edit/unit-test time using JSDoc. It was a deliberate decision to NOT use Typescript as Celastrina routinely takes advantage of JavaScript’s variant abilities. There is no intention on migrating to TypeScript and IMHO, if you want type-safety you should probably be using C# or Java!
