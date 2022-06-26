@@ -5,13 +5,15 @@ Celastrina is a JavaScript framework for simplifying server-less compute in Micr
 Celastrina is flexible enough to support small open-source efforts and can easily scale up to large enterprise deployments. Celastrina is committed to maintaining compatibility with JavaScript libraries released by Microsoft and will continue to adapt and grow with the Microsoft Azure eco-system.
 
 ## Latest Stable Version
-- Core: 4.11.34
-- HTTP: 4.6.11
-- Timer: 4.2.7
+- Core: 4.17.43
+- HTTP: 4.9.23
+- Captcha: 1.0.6
+- Timer: 4.3.13
 
 Please find us on npmjs.com at:
 - [@celastrina/core](https://www.npmjs.com/package/@celastrina/core)
 - [@celastrina/http](https://www.npmjs.com/package/@celastrina/http)
+- [@celastrina/captcha](https://github.com/celastrina/captcha)
 - [@celastrina/timer](https://www.npmjs.com/package/@celastrina/timer)
 
 ## Notice about prior versions and Add-Ons
@@ -27,10 +29,9 @@ const {HTTPAddOn, JSONHTTPContext, JSONHTTPFunction} = require("@celastrina/http
 class MyFirstFunction extends JSONHTTPFunction { 
      constructor(config) {super(config);} 
 
-     async _get(context) { 
+     async get(context) { 
           context.log("Welcome to Celastrina!", LOG_LEVEL.INFO, "MyFirstFunction._get(context)"); 
           context.send({name: "sample", message: "sample message"});  // Return whatever object you'd like
-          context.done(); 
      }
 }
 
@@ -72,14 +73,14 @@ _{method name}(context) {} Where {method name} is the HTTP method. Example:
 That’s it! This is the most basic form of function. At first glance, this may seem more complicated then the base example from Microsoft or frameworks like express.js. The real value in Celastrinajs comes from the integrations required to provide an end-to-end modern, n-factor, cloud application. To leverage security and other PaaS services within Azure, including JWT, Azure App Config, and Azure Key Vault, we recommend more advanced configurations.
 
 ```
-async _post(context) {}
-async _put(context) {}
+async post(context) {}
+async put(context) {}
 ```
 
 Getting local app settings is fairly straight forward:
 
 ```
-async _get(context) { 
+async get(context) { 
      context.log("Welcome to Celastrina!", LOG_LEVEL.INFO, "MyFirstFunction._get(context)"); 
 
      // From the app function Configuration settings instead of process.env.
@@ -88,7 +89,6 @@ async _get(context) {
      _property = await context.getProperty("celastrinajs.test");
 
      context.send({name: "sample", message: "sample message"});  // Return whatever object you'd like
-     context.done(); 
 }
 ```
 
